@@ -50,10 +50,10 @@ biobb_pmx
       
       .. raw:: html
 
-         <details><summary><span class="truncated-version-list"><code>5.3.1-1</code>,  <code>5.3.1-0</code>,  <code>5.3.0-0</code>,  <code>5.2.2-0</code>,  <code>5.2.1-0</code>,  <code>5.1.0-0</code>,  <code>5.0.0-0</code>,  <code>4.2.1-0</code>,  <code>4.2.0-0</code>,  </span></summary>
+         <details><summary><span class="truncated-version-list"><code>5.4.0-0</code>,  <code>5.3.1-1</code>,  <code>5.3.1-0</code>,  <code>5.3.0-0</code>,  <code>5.2.2-0</code>,  <code>5.2.1-0</code>,  <code>5.1.0-0</code>,  <code>5.0.0-0</code>,  <code>4.2.1-0</code>,  </span></summary>
       
 
-      ``5.3.1-1``,  ``5.3.1-0``,  ``5.3.0-0``,  ``5.2.2-0``,  ``5.2.1-0``,  ``5.1.0-0``,  ``5.0.0-0``,  ``4.2.1-0``,  ``4.2.0-0``,  ``4.1.0-0``,  ``4.0.0-0``,  ``3.8.1-0``,  ``3.7.0-0``,  ``3.6.0-0``,  ``3.5.0-0``,  ``3.0.2-0``,  ``3.0.1-0``,  ``3.0.0-0``,  ``2.0.2-0``,  ``2.0.1-0``,  ``2.0.0-0``,  ``1.0.1-1``,  ``1.0.1-0``,  ``1.0.0-0``
+      ``5.4.0-0``,  ``5.3.1-1``,  ``5.3.1-0``,  ``5.3.0-0``,  ``5.2.2-0``,  ``5.2.1-0``,  ``5.1.0-0``,  ``5.0.0-0``,  ``4.2.1-0``,  ``4.2.0-0``,  ``4.1.0-0``,  ``4.0.0-0``,  ``3.8.1-0``,  ``3.7.0-0``,  ``3.6.0-0``,  ``3.5.0-0``,  ``3.0.2-0``,  ``3.0.1-0``,  ``3.0.0-0``,  ``2.0.2-0``,  ``2.0.1-0``,  ``2.0.0-0``,  ``1.0.1-1``,  ``1.0.1-0``,  ``1.0.0-0``
 
       
       .. raw:: html
@@ -62,10 +62,10 @@ biobb_pmx
       
 
    
-   :depends on biobb_common: ``5.3.1``
+   :depends on biobb_common: ``5.4.0``
    :depends on numpy: ``<2.4``
    :depends on pmx_biobb: ``>=5.2.2``
-   :depends on python: ``>=3.10``
+   :depends on python: ``>=3.11``
    :depends on scipy: 
 
    :additional platforms:
@@ -141,7 +141,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "biobb_pmx";
-      var versions = ["5.3.1","5.3.1","5.3.0","5.2.2","5.2.1"];
+      var versions = ["5.4.0","5.3.1","5.3.1","5.3.0","5.2.2"];
    </script>
 
 .. rubric:: Download stats

@@ -28,7 +28,7 @@ fetchmgs
       
       
 
-      ``2.1.3-0``,  ``2.1.2-0``
+      ``2.2.0-0``,  ``2.1.3-0``,  ``2.1.2-0``
 
       
 
@@ -113,7 +113,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "fetchmgs";
-      var versions = ["2.1.3","2.1.2"];
+      var versions = ["2.2.0","2.1.3","2.1.2"];
    </script>
 
 .. rubric:: Download stats

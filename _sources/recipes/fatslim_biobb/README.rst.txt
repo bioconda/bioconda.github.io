@@ -31,12 +31,12 @@ fatslim_biobb
       
       
 
-      ``0.2.2-1``,  ``0.2.2-0``
+      ``0.2.2-2``,  ``0.2.2-1``,  ``0.2.2-0``
 
       
 
    
-   :depends on libgcc: ``>=13``
+   :depends on libgcc: ``>=14``
    :depends on numpy: ``>=1.21,<3``
    :depends on numpy: ``>=1.26``
    :depends on python: ``>=3.10,<3.11.0a0``
@@ -119,7 +119,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "fatslim_biobb";
-      var versions = ["0.2.2","0.2.2"];
+      var versions = ["0.2.2","0.2.2","0.2.2"];
    </script>
 
 .. rubric:: Download stats

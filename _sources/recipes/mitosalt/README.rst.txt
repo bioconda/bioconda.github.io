@@ -13,8 +13,8 @@ mitosalt
 
    MitoSAlt is a pipeline to identify large deletions and duplications in human and mouse mitochondrial genomes from next generation whole genome\/exome sequencing data. The pipeline is capable of analyzing any circular genome in principle\, as long as a proper configuration file is provided.
 
-   :homepage: https://sourceforge.net/projects/mitosalt/
-   :license: MIT / MIT-0
+   :homepage: https://github.com/larsson-lab/MitoSAlt
+   :license: MIT / MIT
    :recipe: /`mitosalt <https://github.com/bioconda/bioconda-recipes/tree/master/recipes/mitosalt>`_/`meta.yaml <https://github.com/bioconda/bioconda-recipes/tree/master/recipes/mitosalt/meta.yaml>`_
 
    This mitosalt version\:
@@ -29,7 +29,7 @@ mitosalt
      \- \`mitosalt.pl \<config\_file\> \<fastq file 1\> \<fastq file 2\> \<study name\>\`
    \- runs the pipeline with single\-end reads
      \- \`mitosalt\_se.pl \<config\_file\> \<fastq file\> \<study name\>\`
-   \- provides configuration file template in the package at \`\$CONDA\_PREFIX\/share\/mitosalt\-1.1.1\-3\/\`
+   \- provides configuration file template in the package at \`\$CONDA\_PREFIX\/share\/mitosalt\-1.1.1\-4\/\`
 
 
 
@@ -41,7 +41,7 @@ mitosalt
       
       
 
-      ``1.1.1-3``,  ``1.1.1-2``,  ``1.1.1-1``,  ``1.1.1-0``
+      ``1.1.1-4``,  ``1.1.1-3``,  ``1.1.1-2``,  ``1.1.1-1``,  ``1.1.1-0``
 
       
 
@@ -135,7 +135,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "mitosalt";
-      var versions = ["1.1.1","1.1.1","1.1.1","1.1.1"];
+      var versions = ["1.1.1","1.1.1","1.1.1","1.1.1","1.1.1"];
    </script>
 
 .. rubric:: Download stats
