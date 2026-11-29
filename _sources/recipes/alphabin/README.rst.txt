@@ -42,9 +42,10 @@ alphabin
       
 
    
-   :depends on __osx: ``>=10.13``
+   :depends on __glibc: ``>=2.17,<3.0.a0``
    :depends on bowtie2: 
-   :depends on libcxx: ``>=19``
+   :depends on libgcc: ``>=14``
+   :depends on libstdcxx: ``>=14``
    :depends on metabat2: 
    :depends on numpy: 
    :depends on prodigal: 
@@ -62,7 +63,7 @@ alphabin
    :depends on r-rcpp: 
    :depends on r-rcppparallel: 
    :depends on samtools: 
-   :depends on tbb-devel: ``>=2023.0.0,<2023.1.0a0``
+   :depends on tbb-devel: ``>=2023.1.0,<2023.2.0a0``
 
    :additional platforms:
       

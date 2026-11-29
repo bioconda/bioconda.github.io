@@ -31,10 +31,10 @@ lsabgc
       
       .. raw:: html
 
-         <details><summary><span class="truncated-version-list"><code>1.1.10-1</code>,  <code>1.1.10-0</code>,  <code>1.1.9-0</code>,  <code>1.1.8-0</code>,  <code>1.1.7-1</code>,  <code>1.1.7-0</code>,  <code>1.1.6-1</code>,  <code>1.1.6-0</code>,  <code>1.1.5-0</code>,  </span></summary>
+         <details><summary><span class="truncated-version-list"><code>1.2.0-0</code>,  <code>1.1.10-1</code>,  <code>1.1.10-0</code>,  <code>1.1.9-0</code>,  <code>1.1.8-0</code>,  <code>1.1.7-1</code>,  <code>1.1.7-0</code>,  <code>1.1.6-1</code>,  <code>1.1.6-0</code>,  </span></summary>
       
 
-      ``1.1.10-1``,  ``1.1.10-0``,  ``1.1.9-0``,  ``1.1.8-0``,  ``1.1.7-1``,  ``1.1.7-0``,  ``1.1.6-1``,  ``1.1.6-0``,  ``1.1.5-0``,  ``1.1.4-0``,  ``1.1.3-0``,  ``1.1.2-3``,  ``1.1.2-2``,  ``1.1.2-1``,  ``1.1.2-0``,  ``1.1.1-0``,  ``1.1.0-0``,  ``1.0.9-0``,  ``1.0.7-0``,  ``1.0.6-0``,  ``1.0.5-0``,  ``1.0.4-0``,  ``1.0.3-0``,  ``1.0.0-0``
+      ``1.2.0-0``,  ``1.1.10-1``,  ``1.1.10-0``,  ``1.1.9-0``,  ``1.1.8-0``,  ``1.1.7-1``,  ``1.1.7-0``,  ``1.1.6-1``,  ``1.1.6-0``,  ``1.1.5-0``,  ``1.1.4-0``,  ``1.1.3-0``,  ``1.1.2-3``,  ``1.1.2-2``,  ``1.1.2-1``,  ``1.1.2-0``,  ``1.1.1-0``,  ``1.1.0-0``,  ``1.0.9-0``,  ``1.0.7-0``,  ``1.0.6-0``,  ``1.0.5-0``,  ``1.0.4-0``,  ``1.0.3-0``,  ``1.0.0-0``
 
       
       .. raw:: html
@@ -43,38 +43,36 @@ lsabgc
       
 
    
-   :depends on bioconductor-ggtree: 
    :depends on biopython: 
-   :depends on cd-hit: 
-   :depends on edlib: 
-   :depends on gecco: ``0.9.6.*``
-   :depends on gffutils: 
-   :depends on intbitset: 
-   :depends on joblib: 
+   :depends on bofasa: 
+   :depends on curl: 
+   :depends on diamond: 
+   :depends on ete3: 
+   :depends on famsa: 
+   :depends on fasttree: 
+   :depends on gecco: ``>=0.10.0``
+   :depends on hmmer: 
+   :depends on iqtree: 
+   :depends on legacy-cgi: 
+   :depends on matplotlib-base: ``>=3.6``
+   :depends on mcl: 
    :depends on muscle: ``5.1.*``
-   :depends on networkx: 
-   :depends on numpy: ``>=2.0.0,<=2.2.6``
+   :depends on numpy: 
    :depends on orthofinder: ``2.5.5.*``
+   :depends on pal2nal: 
    :depends on pandas: 
+   :depends on plotly: ``>=5.0``
    :depends on prodigal: 
-   :depends on pyhmmer: ``0.10.15.*``
    :depends on pyrodigal: 
    :depends on pyseer: ``>=1.3``
-   :depends on python: ``>=3.10``
-   :depends on r-ape: 
-   :depends on r-base: 
-   :depends on r-cowplot: 
-   :depends on r-data.table: 
-   :depends on r-dplyr: 
-   :depends on r-gggenes: 
-   :depends on r-ggplot2: 
-   :depends on r-gridextra: 
-   :depends on r-phytools: 
-   :depends on r-plyr: 
-   :depends on scikit-learn: 
+   :depends on python: ``>=3.11``
+   :depends on rich-argparse: 
+   :depends on scipy: 
    :depends on tar: 
+   :depends on tqdm: 
+   :depends on trimal: 
    :depends on xlsxwriter: ``>=3.0.3``
-   :depends on zol: ``>=1.6.10,<=1.6.19``
+   :depends on zol: ``>=1.8.0``
 
    :additional platforms:
       
@@ -149,7 +147,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "lsabgc";
-      var versions = ["1.1.10","1.1.10","1.1.9","1.1.8","1.1.7"];
+      var versions = ["1.2.0","1.1.10","1.1.10","1.1.9","1.1.8"];
    </script>
 
 .. rubric:: Download stats

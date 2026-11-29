@@ -29,10 +29,10 @@ bioconductor-cogaps
       
       .. raw:: html
 
-         <details><summary><span class="truncated-version-list"><code>3.33.0-0</code>,  <code>3.30.0-0</code>,  <code>3.26.0-0</code>,  <code>3.22.0-0</code>,  <code>3.19.1-0</code>,  <code>3.18.0-1</code>,  <code>3.18.0-0</code>,  <code>3.14.0-2</code>,  <code>3.14.0-1</code>,  </span></summary>
+         <details><summary><span class="truncated-version-list"><code>3.34.0-0</code>,  <code>3.33.0-0</code>,  <code>3.30.0-0</code>,  <code>3.26.0-0</code>,  <code>3.22.0-0</code>,  <code>3.19.1-0</code>,  <code>3.18.0-1</code>,  <code>3.18.0-0</code>,  <code>3.14.0-2</code>,  </span></summary>
       
 
-      ``3.33.0-0``,  ``3.30.0-0``,  ``3.26.0-0``,  ``3.22.0-0``,  ``3.19.1-0``,  ``3.18.0-1``,  ``3.18.0-0``,  ``3.14.0-2``,  ``3.14.0-1``,  ``3.14.0-0``,  ``3.12.0-0``,  ``3.10.0-1``,  ``3.10.0-0``,  ``3.8.0-0``,  ``3.6.0-0``,  ``3.4.1-0``,  ``3.2.1-0``
+      ``3.34.0-0``,  ``3.33.0-0``,  ``3.30.0-0``,  ``3.26.0-0``,  ``3.22.0-0``,  ``3.19.1-0``,  ``3.18.0-1``,  ``3.18.0-0``,  ``3.14.0-2``,  ``3.14.0-1``,  ``3.14.0-0``,  ``3.12.0-0``,  ``3.10.0-1``,  ``3.10.0-0``,  ``3.8.0-0``,  ``3.6.0-0``,  ``3.4.1-0``,  ``3.2.1-0``
 
       
       .. raw:: html
@@ -147,7 +147,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "bioconductor-cogaps";
-      var versions = ["3.33.0","3.30.0","3.26.0","3.22.0","3.19.1"];
+      var versions = ["3.34.0","3.33.0","3.30.0","3.26.0","3.22.0"];
    </script>
 
 .. rubric:: Download stats

@@ -39,9 +39,10 @@ adamixture
       
 
    
-   :depends on __osx: ``>=10.13``
+   :depends on __glibc: ``>=2.17,<3.0.a0``
+   :depends on _openmp_mutex: ``>=4.5``
    :depends on configargparse: ``>=1.7.0``
-   :depends on llvm-openmp: ``>=19.1.7``
+   :depends on libgcc: ``>=14``
    :depends on matplotlib-base: ``>=3.8.0``
    :depends on numpy: ``>=1.21,<3``
    :depends on numpy: ``>=2.0.0``

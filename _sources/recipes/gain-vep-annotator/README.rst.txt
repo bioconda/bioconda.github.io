@@ -34,7 +34,7 @@ gain-vep-annotator
       
       
 
-      ``2026.11.1-0``
+      ``2026.11.2-0``,  ``2026.11.1-0``
 
       
 
@@ -115,7 +115,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "gain-vep-annotator";
-      var versions = ["2026.11.1"];
+      var versions = ["2026.11.2","2026.11.1"];
    </script>
 
 .. rubric:: Download stats

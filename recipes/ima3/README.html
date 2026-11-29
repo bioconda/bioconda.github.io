@@ -469,13 +469,13 @@
 <dl class="conda recipe">
 <dt class="sig sig-object conda">
 <span class="property"><span class="pre">recipe</span> </span><span class="sig-name descname"><span class="pre">ima3</span></span></dt>
-<dd><p>IMa3 can be used to solve a fundamental problem in evolutionary genetics, which is to jointly consider phylogenetic history and pouplation genetic history, including gene exchange. IMa3 can be used to estimate the rooted phylogenetic tree for multiple populations, and does so while integrating over all possible Isolation-with-Migration models</p>
+<dd><p>IMa3 can be used to solve a fundamental problem in evolutionary genetics, which is to jointly consider phylogenetic history and pouplation genetic history, including gene exchange. IMa3 can be used to estimate the rooted phylogenetic tree for multiple populations, and does so while integrating over all possible Isolation-with-Migration models.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Homepage<span class="colon">:</span></dt>
 <dd class="field-odd"><p><a class="github reference external" href="https://github.com/jodyhey/IMa3">jodyhey/IMa3</a></p>
 </dd>
 <dt class="field-even">License<span class="colon">:</span></dt>
-<dd class="field-even"><p>GPL (&gt;= 3)</p>
+<dd class="field-even"><p>GPL3 / GPL-3.0-or-later</p>
 </dd>
 <dt class="field-odd">Recipe<span class="colon">:</span></dt>
 <dd class="field-odd"><p>/<a class="reference external" href="https://github.com/bioconda/bioconda-recipes/tree/master/recipes/ima3">ima3</a>/<a class="reference external" href="https://github.com/bioconda/bioconda-recipes/tree/master/recipes/ima3/meta.yaml">meta.yaml</a></p>
@@ -487,20 +487,20 @@
 <dt class="sig sig-object conda" id="package-ima3">
 <span class="property"><span class="pre">package</span> </span><span class="sig-name descname"><span class="pre">ima3</span></span><a class="headerlink" href="#package-ima3" title="Link to this definition">#</a></dt>
 <dd><p><a class="reference external" href="https://anaconda.org/bioconda/ima3"><img alt="(downloads)" src="https://img.shields.io/conda/dn/bioconda/ima3.svg?style=flat" /></a> <a class="reference external" href="https://quay.io/repository/biocontainers/ima3"><img alt="docker_ima3" src="https://quay.io/repository/biocontainers/ima3/status" /></a></p>
-<dl class="field-list simple">
+<dl class="field-list">
 <dt class="field-odd">Versions<span class="colon">:</span></dt>
-<dd class="field-odd"><p><code class="docutils literal notranslate"><span class="pre">1.13-2</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.13-1</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.13-0</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.12-3</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.12-2</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.12-1</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.12-0</span></code></p>
+<dd class="field-odd"><p><code class="docutils literal notranslate"><span class="pre">1.14-0</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.13-2</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.13-1</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.13-0</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.12-3</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.12-2</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.12-1</span></code>,  <code class="docutils literal notranslate"><span class="pre">1.12-0</span></code></p>
 </dd>
 <dt class="field-even">Depends<span class="colon">:</span></dt>
 <dd class="field-even field-list-wrapped"><ul class="simple">
-<li><p><span><code class="xref conda conda-depends docutils literal notranslate"><span class="pre">on</span> <span class="pre">libgcc</span></code></span> <code class="docutils literal notranslate"><span class="pre">&gt;=13</span></code></p></li>
-<li><p><span><code class="xref conda conda-depends docutils literal notranslate"><span class="pre">on</span> <span class="pre">libstdcxx</span></code></span> <code class="docutils literal notranslate"><span class="pre">&gt;=13</span></code></p></li>
+<li><p><span><code class="xref conda conda-depends docutils literal notranslate"><span class="pre">on</span> <span class="pre">libgcc</span></code></span> <code class="docutils literal notranslate"><span class="pre">&gt;=14</span></code></p></li>
+<li><p><span><code class="xref conda conda-depends docutils literal notranslate"><span class="pre">on</span> <span class="pre">libstdcxx</span></code></span> <code class="docutils literal notranslate"><span class="pre">&gt;=14</span></code></p></li>
 <li><p><span><code class="xref conda conda-depends docutils literal notranslate"><span class="pre">on</span> <span class="pre">openmpi</span></code></span> <code class="docutils literal notranslate"><span class="pre">&gt;=1.8</span></code></p></li>
-<li><p><span><code class="xref conda conda-depends docutils literal notranslate"><span class="pre">on</span> <span class="pre">openmpi</span></code></span> <code class="docutils literal notranslate"><span class="pre">&gt;=5.0.6,&lt;6.0a0</span></code></p></li>
+<li><p><span><code class="xref conda conda-depends docutils literal notranslate"><span class="pre">on</span> <span class="pre">openmpi</span></code></span> <code class="docutils literal notranslate"><span class="pre">&gt;=5.0.11,&lt;6.0a0</span></code></p></li>
 </ul>
 </dd>
 <dt class="field-odd">Additional platforms<span class="colon">:</span></dt>
-<dd class="field-odd"><p></p></dd>
+<dd class="field-odd"><span class="additional-platforms"><code>linux-aarch64</code>,  <code>osx-arm64</code></span></dd>
 </dl>
 </dd></dl>
 
@@ -555,7 +555,7 @@ Thus, workflow steps can be often directly annotated to use the package, leading
 Check the documentation of your workflow management system to find out about the integration.</p>
 <script>
    var package = "ima3";
-   var versions = ["1.13","1.13","1.13","1.12","1.12"];
+   var versions = ["1.14","1.13","1.13","1.13","1.12"];
 </script><p class="rubric">Download stats</p>
 <div style="width: 100%" id="download_plot_ima3"></div>
 <div style="width: 100%" id="platform_plot_ima3"></div>

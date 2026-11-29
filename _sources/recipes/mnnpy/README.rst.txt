@@ -33,10 +33,10 @@ mnnpy
       
 
    
-   :depends on __osx: ``>=10.13``
+   :depends on __glibc: ``>=2.17,<3.0.a0``
+   :depends on _openmp_mutex: ``>=4.5``
    :depends on anndata: ``>=0.9.2,<0.13``
-   :depends on llvm-openmp: ``>=19.1.7``
-   :depends on llvm-openmp: ``>=23.1.5``
+   :depends on libgcc: ``>=14``
    :depends on numba: 
    :depends on numpy: ``>=1.23.5,<2.3``
    :depends on pandas: 

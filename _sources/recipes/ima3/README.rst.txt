@@ -11,10 +11,10 @@ ima3
    :replaces_section_title:
    :noindex:
 
-   IMa3 can be used to solve a fundamental problem in evolutionary genetics\, which is to jointly consider phylogenetic history and pouplation genetic history\, including gene exchange. IMa3 can be used to estimate the rooted phylogenetic tree for multiple populations\, and does so while integrating over all possible Isolation\-with\-Migration models
+   IMa3 can be used to solve a fundamental problem in evolutionary genetics\, which is to jointly consider phylogenetic history and pouplation genetic history\, including gene exchange. IMa3 can be used to estimate the rooted phylogenetic tree for multiple populations\, and does so while integrating over all possible Isolation\-with\-Migration models.
 
    :homepage: https://github.com/jodyhey/IMa3
-   :license: GPL (>= 3)
+   :license: GPL3 / GPL-3.0-or-later
    :recipe: /`ima3 <https://github.com/bioconda/bioconda-recipes/tree/master/recipes/ima3>`_/`meta.yaml <https://github.com/bioconda/bioconda-recipes/tree/master/recipes/ima3/meta.yaml>`_
 
    
@@ -28,17 +28,21 @@ ima3
       
       
 
-      ``1.13-2``,  ``1.13-1``,  ``1.13-0``,  ``1.12-3``,  ``1.12-2``,  ``1.12-1``,  ``1.12-0``
+      ``1.14-0``,  ``1.13-2``,  ``1.13-1``,  ``1.13-0``,  ``1.12-3``,  ``1.12-2``,  ``1.12-1``,  ``1.12-0``
 
       
 
    
-   :depends on libgcc: ``>=13``
-   :depends on libstdcxx: ``>=13``
+   :depends on libgcc: ``>=14``
+   :depends on libstdcxx: ``>=14``
    :depends on openmpi: ``>=1.8``
-   :depends on openmpi: ``>=5.0.6,<6.0a0``
+   :depends on openmpi: ``>=5.0.11,<6.0a0``
 
    :additional platforms:
+      
+      .. raw:: html
+
+         <span class="additional-platforms"><code>linux-aarch64</code>,  <code>osx-arm64</code></span>
       
 
 
@@ -111,7 +115,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "ima3";
-      var versions = ["1.13","1.13","1.13","1.12","1.12"];
+      var versions = ["1.14","1.13","1.13","1.13","1.12"];
    </script>
 
 .. rubric:: Download stats

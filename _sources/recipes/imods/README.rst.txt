@@ -34,9 +34,6 @@ imods
 
    
    :depends on arpack: ``>=3.7.0,<4``
-   :depends on libgfortran5: 
-   :depends on libopenblas: 
-   :depends on mkl: ``>=2023.0,<2024``
 
    :additional platforms:
       

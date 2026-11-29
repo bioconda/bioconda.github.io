@@ -29,7 +29,7 @@ get_pangenes
       
       
 
-      ``20250904-0``,  ``20250123-0``,  ``1.3-0``
+      ``20261126-0``,  ``20250904-0``,  ``20250123-0``,  ``1.3-0``
 
       
 
@@ -122,7 +122,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "get_pangenes";
-      var versions = ["20250904","20250123","1.3"];
+      var versions = ["20261126","20250904","20250123","1.3"];
    </script>
 
 .. rubric:: Download stats

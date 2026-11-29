@@ -36,9 +36,17 @@ pastml
    :versions:
       
       
+      .. raw:: html
 
-      ``1.9.51-0``,  ``1.9.50-0``,  ``1.9.49-0``,  ``1.9.48-0``,  ``1.9.46-0``,  ``1.9.45-0``,  ``1.9.43-0``,  ``1.9.40-0``,  ``1.9.39-0``
+         <details><summary><span class="truncated-version-list"><code>1.9.52-0</code>,  <code>1.9.51-0</code>,  <code>1.9.50-0</code>,  <code>1.9.49-0</code>,  <code>1.9.48-0</code>,  <code>1.9.46-0</code>,  <code>1.9.45-0</code>,  <code>1.9.43-0</code>,  <code>1.9.40-0</code>,  </span></summary>
+      
 
+      ``1.9.52-0``,  ``1.9.51-0``,  ``1.9.50-0``,  ``1.9.49-0``,  ``1.9.48-0``,  ``1.9.46-0``,  ``1.9.45-0``,  ``1.9.43-0``,  ``1.9.40-0``,  ``1.9.39-0``
+
+      
+      .. raw:: html
+
+         </details>
       
 
    
@@ -125,7 +133,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "pastml";
-      var versions = ["1.9.51","1.9.50","1.9.49","1.9.48","1.9.46"];
+      var versions = ["1.9.52","1.9.51","1.9.50","1.9.49","1.9.48"];
    </script>
 
 .. rubric:: Download stats

@@ -33,7 +33,8 @@ focaloop
       
 
    
-   :depends on __osx: ``>=10.13``
+   :depends on __glibc: ``>=2.17,<3.0.a0``
+   :depends on _openmp_mutex: ``>=4.5``
    :depends on barrnap: 
    :depends on bcftools: ``>=1.21``
    :depends on biopython: ``>=1.83``
@@ -46,8 +47,7 @@ focaloop
    :depends on hmmer: 
    :depends on htslib: ``>=1.21``
    :depends on infernal: 
-   :depends on llvm-openmp: ``>=19.1.7``
-   :depends on llvm-openmp: ``>=23.1.6``
+   :depends on libgcc: ``>=14``
    :depends on mappy: ``>=2.26``
    :depends on minimap2: ``>=2.28``
    :depends on miniprot: 

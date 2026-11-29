@@ -36,7 +36,8 @@ scanitd
       
 
    
-   :depends on __osx: ``>=10.13``
+   :depends on __glibc: ``>=2.17,<3.0.a0``
+   :depends on libgcc: ``>=14``
    :depends on loguru: ``>=0.7.0``
    :depends on numpy: ``>=2.0.0``
    :depends on psutil: ``>=5.9.5``

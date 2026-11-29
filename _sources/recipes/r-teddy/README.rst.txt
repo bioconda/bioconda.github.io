@@ -33,7 +33,7 @@ r-teddy
       
 
    
-   :depends on __osx: ``>=10.13``
+   :depends on __glibc: ``>=2.17,<3.0.a0``
    :depends on bioconductor-biocparallel: ``>=1.44.0,<1.45.0a0``
    :depends on bioconductor-biostrings: ``>=2.78.0,<2.79.0a0``
    :depends on bioconductor-deseq2: ``>=1.50.2,<1.51.0a0``
@@ -50,8 +50,9 @@ r-teddy
    :depends on bioconductor-summarizedexperiment: ``>=1.40.0,<1.41.0a0``
    :depends on bioconductor-txdbmaker: ``>=1.6.2,<1.7.0a0``
    :depends on bzip2: ``>=1.0.8,<2.0a0``
-   :depends on libcxx: ``>=19``
+   :depends on libgcc: ``>=14``
    :depends on liblzma: ``>=5.8.3,<6.0a0``
+   :depends on libstdcxx: ``>=14``
    :depends on libzlib: ``>=1.3.2,<2.0a0``
    :depends on r-base: ``>=4.5,<4.6.0a0``
    :depends on r-dplyr: ``>=1.1.1``

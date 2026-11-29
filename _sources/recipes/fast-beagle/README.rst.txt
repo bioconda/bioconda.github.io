@@ -34,12 +34,12 @@ fast-beagle
       
       
 
-      ``5.5.4-0``,  ``5.5.3-0``,  ``5.5.1-0``
+      ``5.5.6-0``,  ``5.5.4-0``,  ``5.5.3-0``,  ``5.5.1-0``
 
       
 
    
-   :depends on htslib: ``>=1.24,<1.25.0a0``
+   :depends on htslib: ``>=1.25,<1.26.0a0``
    :depends on libgcc: ``>=14``
 
    :additional platforms:
@@ -119,7 +119,7 @@ Check the documentation of your workflow management system to find out about the
 
    <script>
       var package = "fast-beagle";
-      var versions = ["5.5.4","5.5.3","5.5.1"];
+      var versions = ["5.5.6","5.5.4","5.5.3","5.5.1"];
    </script>
 
 .. rubric:: Download stats
